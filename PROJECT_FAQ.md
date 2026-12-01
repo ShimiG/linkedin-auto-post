@@ -25,7 +25,7 @@ LinkedIn Auto Post does not use a database, a server, paid services or telemetry
 
 ## How AI was used
 
-LinkedIn Auto Post: how AI tools were used to build the project is not documented. The author has not yet provided a statement about AI use during development, and this section should be replaced with that statement before publishing. This section covers the development process only. The AI services that LinkedIn Auto Post calls while it runs (Groq, Google Gemini and Cloudflare Workers AI) are listed under "External services and integrations".
+LinkedIn Auto Post was built with AI assistance at every stage, under the author's direction. The author started with research, using AI to explore possible approaches and tools. Based on that research, the author chose the build path and designed a roadmap and a phased build plan together with AI. Development started only after the author approved the plan. Claude Code then generated the code phase by phase. Each phase was broken into many small parts, so every change stayed small and reviewable. Throughout development, the author directed the work and tested each change manually. The author configured Claude Code to always explain the reasoning behind every change, and read its full explanation for each one. The author never shares API keys, tokens or other secrets with any AI tool, and the code the author works on with AI contains no credentials.
 
 ## Known limitations
 
